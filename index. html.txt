@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Green Plants World</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #e8f5e9;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #1b5e20;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .container {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .plant-card {
+            display: inline-block;
+            background: white;
+            width: 250px;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+        }
+
+        .plant-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌿 Green Plants World</h1>
+    <p>Save Plants, Save Earth</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Plants</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Our Popular Plants</h2>
+
+    <div class="plant-card">
+        <img src="https://via.placeholder.com/250x200" alt="Aloe Vera">
+        <h3>Aloe Vera</h3>
+        <p>Medicinal plant with many health benefits.</p>
+    </div>
+
+    <div class="plant-card">
+        <img src="https://via.placeholder.com/250x200" alt="Money Plant">
+        <h3>Money Plant</h3>
+        <p>Brings positivity and improves air quality.</p>
+    </div>
+
+    <div class="plant-card">
+        <img src="https://via.placeholder.com/250x200" alt="Rose Plant">
+        <h3>Rose Plant</h3>
+        <p>Beautiful flowering plant for gardens.</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Green Plants World | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
